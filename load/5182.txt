@@ -1,0 +1,1494 @@
+
+Image Name:   System Idle Process
+PID:          0
+Session Name: Services
+Session#:     0
+Mem Usage:    8 K
+
+Image Name:   System
+PID:          4
+Session Name: Services
+Session#:     0
+Mem Usage:    152 K
+
+Image Name:   Registry
+PID:          124
+Session Name: Services
+Session#:     0
+Mem Usage:    75,488 K
+
+Image Name:   smss.exe
+PID:          724
+Session Name: Services
+Session#:     0
+Mem Usage:    740 K
+
+Image Name:   csrss.exe
+PID:          828
+Session Name: Services
+Session#:     0
+Mem Usage:    4,880 K
+
+Image Name:   wininit.exe
+PID:          944
+Session Name: Services
+Session#:     0
+Mem Usage:    5,060 K
+
+Image Name:   csrss.exe
+PID:          952
+Session Name: Console
+Session#:     1
+Mem Usage:    5,572 K
+
+Image Name:   services.exe
+PID:          1016
+Session Name: Services
+Session#:     0
+Mem Usage:    11,336 K
+
+Image Name:   lsass.exe
+PID:          412
+Session Name: Services
+Session#:     0
+Mem Usage:    22,492 K
+
+Image Name:   svchost.exe
+PID:          1044
+Session Name: Services
+Session#:     0
+Mem Usage:    31,180 K
+
+Image Name:   fontdrvhost.exe
+PID:          1076
+Session Name: Services
+Session#:     0
+Mem Usage:    2,744 K
+
+Image Name:   WUDFHost.exe
+PID:          1112
+Session Name: Services
+Session#:     0
+Mem Usage:    15,884 K
+
+Image Name:   svchost.exe
+PID:          1168
+Session Name: Services
+Session#:     0
+Mem Usage:    17,820 K
+
+Image Name:   svchost.exe
+PID:          1224
+Session Name: Services
+Session#:     0
+Mem Usage:    7,468 K
+
+Image Name:   winlogon.exe
+PID:          1300
+Session Name: Console
+Session#:     1
+Mem Usage:    11,296 K
+
+Image Name:   fontdrvhost.exe
+PID:          1356
+Session Name: Console
+Session#:     1
+Mem Usage:    17,520 K
+
+Image Name:   dwm.exe
+PID:          1436
+Session Name: Console
+Session#:     1
+Mem Usage:    297,816 K
+
+Image Name:   svchost.exe
+PID:          1524
+Session Name: Services
+Session#:     0
+Mem Usage:    6,904 K
+
+Image Name:   svchost.exe
+PID:          1540
+Session Name: Services
+Session#:     0
+Mem Usage:    10,540 K
+
+Image Name:   svchost.exe
+PID:          1548
+Session Name: Services
+Session#:     0
+Mem Usage:    11,200 K
+
+Image Name:   svchost.exe
+PID:          1704
+Session Name: Services
+Session#:     0
+Mem Usage:    8,580 K
+
+Image Name:   svchost.exe
+PID:          1712
+Session Name: Services
+Session#:     0
+Mem Usage:    10,312 K
+
+Image Name:   svchost.exe
+PID:          1824
+Session Name: Services
+Session#:     0
+Mem Usage:    15,728 K
+
+Image Name:   IntelCpHDCPSvc.exe
+PID:          1832
+Session Name: Services
+Session#:     0
+Mem Usage:    5,692 K
+
+Image Name:   svchost.exe
+PID:          1840
+Session Name: Services
+Session#:     0
+Mem Usage:    7,296 K
+
+Image Name:   svchost.exe
+PID:          1876
+Session Name: Services
+Session#:     0
+Mem Usage:    5,048 K
+
+Image Name:   svchost.exe
+PID:          1916
+Session Name: Services
+Session#:     0
+Mem Usage:    14,876 K
+
+Image Name:   svchost.exe
+PID:          1424
+Session Name: Services
+Session#:     0
+Mem Usage:    12,452 K
+
+Image Name:   IntelCpHeciSvc.exe
+PID:          2116
+Session Name: Services
+Session#:     0
+Mem Usage:    5,444 K
+
+Image Name:   svchost.exe
+PID:          2192
+Session Name: Services
+Session#:     0
+Mem Usage:    7,340 K
+
+Image Name:   svchost.exe
+PID:          2224
+Session Name: Services
+Session#:     0
+Mem Usage:    5,668 K
+
+Image Name:   svchost.exe
+PID:          2276
+Session Name: Services
+Session#:     0
+Mem Usage:    17,948 K
+
+Image Name:   svchost.exe
+PID:          2328
+Session Name: Services
+Session#:     0
+Mem Usage:    6,380 K
+
+Image Name:   amdfendrsr.exe
+PID:          2480
+Session Name: Services
+Session#:     0
+Mem Usage:    5,704 K
+
+Image Name:   atiesrxx.exe
+PID:          2504
+Session Name: Services
+Session#:     0
+Mem Usage:    5,048 K
+
+Image Name:   svchost.exe
+PID:          2576
+Session Name: Services
+Session#:     0
+Mem Usage:    11,004 K
+
+Image Name:   svchost.exe
+PID:          2688
+Session Name: Services
+Session#:     0
+Mem Usage:    10,988 K
+
+Image Name:   svchost.exe
+PID:          2800
+Session Name: Services
+Session#:     0
+Mem Usage:    8,576 K
+
+Image Name:   atieclxx.exe
+PID:          2844
+Session Name: Console
+Session#:     1
+Mem Usage:    12,072 K
+
+Image Name:   svchost.exe
+PID:          2872
+Session Name: Services
+Session#:     0
+Mem Usage:    12,964 K
+
+Image Name:   svchost.exe
+PID:          2888
+Session Name: Services
+Session#:     0
+Mem Usage:    4,744 K
+
+Image Name:   svchost.exe
+PID:          2880
+Session Name: Services
+Session#:     0
+Mem Usage:    6,492 K
+
+Image Name:   svchost.exe
+PID:          1192
+Session Name: Services
+Session#:     0
+Mem Usage:    7,444 K
+
+Image Name:   svchost.exe
+PID:          2452
+Session Name: Services
+Session#:     0
+Mem Usage:    4,956 K
+
+Image Name:   Memory Compression
+PID:          2832
+Session Name: Services
+Session#:     0
+Mem Usage:    373,576 K
+
+Image Name:   igfxCUIService.exe
+PID:          3100
+Session Name: Services
+Session#:     0
+Mem Usage:    7,568 K
+
+Image Name:   svchost.exe
+PID:          3160
+Session Name: Services
+Session#:     0
+Mem Usage:    16,828 K
+
+Image Name:   svchost.exe
+PID:          3212
+Session Name: Services
+Session#:     0
+Mem Usage:    6,960 K
+
+Image Name:   svchost.exe
+PID:          3220
+Session Name: Services
+Session#:     0
+Mem Usage:    8,564 K
+
+Image Name:   svchost.exe
+PID:          3304
+Session Name: Services
+Session#:     0
+Mem Usage:    6,524 K
+
+Image Name:   svchost.exe
+PID:          3392
+Session Name: Services
+Session#:     0
+Mem Usage:    7,516 K
+
+Image Name:   svchost.exe
+PID:          3480
+Session Name: Services
+Session#:     0
+Mem Usage:    5,544 K
+
+Image Name:   svchost.exe
+PID:          3656
+Session Name: Services
+Session#:     0
+Mem Usage:    8,164 K
+
+Image Name:   dasHost.exe
+PID:          3696
+Session Name: Services
+Session#:     0
+Mem Usage:    11,396 K
+
+Image Name:   svchost.exe
+PID:          3720
+Session Name: Services
+Session#:     0
+Mem Usage:    13,112 K
+
+Image Name:   SbieSvc.exe
+PID:          3832
+Session Name: Services
+Session#:     0
+Mem Usage:    4,936 K
+
+Image Name:   sihost.exe
+PID:          3852
+Session Name: Console
+Session#:     1
+Mem Usage:    36,976 K
+
+Image Name:   svchost.exe
+PID:          3900
+Session Name: Console
+Session#:     1
+Mem Usage:    7,276 K
+
+Image Name:   svchost.exe
+PID:          3908
+Session Name: Console
+Session#:     1
+Mem Usage:    28,044 K
+
+Image Name:   PresentationFontCache.exe
+PID:          3260
+Session Name: Services
+Session#:     0
+Mem Usage:    18,020 K
+
+Image Name:   svchost.exe
+PID:          1416
+Session Name: Console
+Session#:     1
+Mem Usage:    35,528 K
+
+Image Name:   RtkAudioService64.exe
+PID:          4148
+Session Name: Services
+Session#:     0
+Mem Usage:    6,180 K
+
+Image Name:   taskhostw.exe
+PID:          4188
+Session Name: Console
+Session#:     1
+Mem Usage:    18,576 K
+
+Image Name:   svchost.exe
+PID:          4348
+Session Name: Services
+Session#:     0
+Mem Usage:    14,148 K
+
+Image Name:   svchost.exe
+PID:          4376
+Session Name: Services
+Session#:     0
+Mem Usage:    14,948 K
+
+Image Name:   svchost.exe
+PID:          4388
+Session Name: Services
+Session#:     0
+Mem Usage:    20,196 K
+
+Image Name:   svchost.exe
+PID:          4504
+Session Name: Services
+Session#:     0
+Mem Usage:    5,548 K
+
+Image Name:   svchost.exe
+PID:          4524
+Session Name: Services
+Session#:     0
+Mem Usage:    8,396 K
+
+Image Name:   svchost.exe
+PID:          4640
+Session Name: Services
+Session#:     0
+Mem Usage:    6,456 K
+
+Image Name:   svchost.exe
+PID:          4720
+Session Name: Services
+Session#:     0
+Mem Usage:    7,380 K
+
+Image Name:   ctfmon.exe
+PID:          4760
+Session Name: Console
+Session#:     1
+Mem Usage:    20,524 K
+
+Image Name:   svchost.exe
+PID:          4892
+Session Name: Services
+Session#:     0
+Mem Usage:    17,008 K
+
+Image Name:   svchost.exe
+PID:          4956
+Session Name: Services
+Session#:     0
+Mem Usage:    13,140 K
+
+Image Name:   svchost.exe
+PID:          4964
+Session Name: Services
+Session#:     0
+Mem Usage:    21,076 K
+
+Image Name:   svchost.exe
+PID:          5008
+Session Name: Services
+Session#:     0
+Mem Usage:    10,424 K
+
+Image Name:   spoolsv.exe
+PID:          5044
+Session Name: Services
+Session#:     0
+Mem Usage:    20,336 K
+
+Image Name:   svchost.exe
+PID:          5056
+Session Name: Services
+Session#:     0
+Mem Usage:    9,364 K
+
+Image Name:   svchost.exe
+PID:          5104
+Session Name: Services
+Session#:     0
+Mem Usage:    16,192 K
+
+Image Name:   svchost.exe
+PID:          5268
+Session Name: Services
+Session#:     0
+Mem Usage:    6,576 K
+
+Image Name:   dasHost.exe
+PID:          5280
+Session Name: Services
+Session#:     0
+Mem Usage:    3,268 K
+
+Image Name:   RAVBg64.exe
+PID:          5428
+Session Name: Console
+Session#:     1
+Mem Usage:    12,208 K
+
+Image Name:   svchost.exe
+PID:          5516
+Session Name: Services
+Session#:     0
+Mem Usage:    44,332 K
+
+Image Name:   agent_ovpnconnect.exe
+PID:          5524
+Session Name: Services
+Session#:     0
+Mem Usage:    9,564 K
+
+Image Name:   Dell.TechHub.exe
+PID:          5544
+Session Name: Services
+Session#:     0
+Mem Usage:    83,052 K
+
+Image Name:   escsvc64.exe
+PID:          5572
+Session Name: Services
+Session#:     0
+Mem Usage:    5,688 K
+
+Image Name:   EpSecuritySupport.exe
+PID:          5564
+Session Name: Services
+Session#:     0
+Mem Usage:    5,500 K
+
+Image Name:   disksvs.exe
+PID:          5580
+Session Name: Services
+Session#:     0
+Mem Usage:    7,960 K
+
+Image Name:   svchost.exe
+PID:          5604
+Session Name: Services
+Session#:     0
+Mem Usage:    13,240 K
+
+Image Name:   svchost.exe
+PID:          5628
+Session Name: Services
+Session#:     0
+Mem Usage:    31,116 K
+
+Image Name:   AdminService.exe
+PID:          5648
+Session Name: Services
+Session#:     0
+Mem Usage:    6,120 K
+
+Image Name:   svchost.exe
+PID:          5656
+Session Name: Services
+Session#:     0
+Mem Usage:    6,372 K
+
+Image Name:   OneApp.IGCC.WinService.exe
+PID:          5672
+Session Name: Services
+Session#:     0
+Mem Usage:    47,168 K
+
+Image Name:   PrintCtrl.exe
+PID:          5752
+Session Name: Services
+Session#:     0
+Mem Usage:    3,848 K
+
+Image Name:   OfficeClickToRun.exe
+PID:          5760
+Session Name: Services
+Session#:     0
+Mem Usage:    46,596 K
+
+Image Name:   esif_uf.exe
+PID:          5768
+Session Name: Services
+Session#:     0
+Mem Usage:    5,056 K
+
+Image Name:   svchost.exe
+PID:          5784
+Session Name: Services
+Session#:     0
+Mem Usage:    9,324 K
+
+Image Name:   QcomWlanSrvx64.exe
+PID:          5800
+Session Name: Services
+Session#:     0
+Mem Usage:    4,736 K
+
+Image Name:   net_updater32.exe
+PID:          5812
+Session Name: Services
+Session#:     0
+Mem Usage:    37,320 K
+
+Image Name:   svchost.exe
+PID:          5820
+Session Name: Services
+Session#:     0
+Mem Usage:    5,048 K
+
+Image Name:   ovpnhelper_service.exe
+PID:          5828
+Session Name: Services
+Session#:     0
+Mem Usage:    9,404 K
+
+Image Name:   net_updater64.exe
+PID:          5836
+Session Name: Services
+Session#:     0
+Mem Usage:    126,236 K
+
+Image Name:   ss_conn_service2.exe
+PID:          5844
+Session Name: Services
+Session#:     0
+Mem Usage:    6,296 K
+
+Image Name:   hMailServer.exe
+PID:          5856
+Session Name: Services
+Session#:     0
+Mem Usage:    15,736 K
+
+Image Name:   svchost.exe
+PID:          5864
+Session Name: Services
+Session#:     0
+Mem Usage:    19,004 K
+
+Image Name:   ss_conn_service.exe
+PID:          5872
+Session Name: Services
+Session#:     0
+Mem Usage:    4,788 K
+
+Image Name:   MsMpEng.exe
+PID:          5880
+Session Name: Services
+Session#:     0
+Mem Usage:    325,672 K
+
+Image Name:   WMIRegistrationService.exe
+PID:          5888
+Session Name: Services
+Session#:     0
+Mem Usage:    9,708 K
+
+Image Name:   svchost.exe
+PID:          5896
+Session Name: Services
+Session#:     0
+Mem Usage:    7,964 K
+
+Image Name:   MpDefenderCoreService.exe
+PID:          5904
+Session Name: Services
+Session#:     0
+Mem Usage:    19,000 K
+
+Image Name:   svchost.exe
+PID:          5912
+Session Name: Services
+Session#:     0
+Mem Usage:    4,316 K
+
+Image Name:   pg_ctl.exe
+PID:          6040
+Session Name: Services
+Session#:     0
+Mem Usage:    6,448 K
+
+Image Name:   svchost.exe
+PID:          6236
+Session Name: Services
+Session#:     0
+Mem Usage:    4,216 K
+
+Image Name:   PrintDisp.exe
+PID:          6488
+Session Name: Console
+Session#:     1
+Mem Usage:    6,656 K
+
+Image Name:   svchost.exe
+PID:          6604
+Session Name: Services
+Session#:     0
+Mem Usage:    6,892 K
+
+Image Name:   igfxEM.exe
+PID:          6828
+Session Name: Console
+Session#:     1
+Mem Usage:    12,028 K
+
+Image Name:   WmiPrvSE.exe
+PID:          6912
+Session Name: Services
+Session#:     0
+Mem Usage:    41,880 K
+
+Image Name:   svchost.exe
+PID:          6932
+Session Name: Services
+Session#:     0
+Mem Usage:    12,124 K
+
+Image Name:   postgres.exe
+PID:          7972
+Session Name: Services
+Session#:     0
+Mem Usage:    17,112 K
+
+Image Name:   conhost.exe
+PID:          7984
+Session Name: Services
+Session#:     0
+Mem Usage:    5,932 K
+
+Image Name:   svchost.exe
+PID:          6224
+Session Name: Services
+Session#:     0
+Mem Usage:    6,100 K
+
+Image Name:   svchost.exe
+PID:          6212
+Session Name: Services
+Session#:     0
+Mem Usage:    6,276 K
+
+Image Name:   postgres.exe
+PID:          8332
+Session Name: Services
+Session#:     0
+Mem Usage:    4,696 K
+
+Image Name:   explorer.exe
+PID:          8420
+Session Name: Console
+Session#:     1
+Mem Usage:    217,172 K
+
+Image Name:   postgres.exe
+PID:          8560
+Session Name: Services
+Session#:     0
+Mem Usage:    4,996 K
+
+Image Name:   postgres.exe
+PID:          8568
+Session Name: Services
+Session#:     0
+Mem Usage:    5,972 K
+
+Image Name:   postgres.exe
+PID:          8576
+Session Name: Services
+Session#:     0
+Mem Usage:    4,944 K
+
+Image Name:   postgres.exe
+PID:          8588
+Session Name: Services
+Session#:     0
+Mem Usage:    5,896 K
+
+Image Name:   postgres.exe
+PID:          8596
+Session Name: Services
+Session#:     0
+Mem Usage:    5,192 K
+
+Image Name:   dllhost.exe
+PID:          9132
+Session Name: Services
+Session#:     0
+Mem Usage:    10,532 K
+
+Image Name:   svchost.exe
+PID:          9200
+Session Name: Services
+Session#:     0
+Mem Usage:    4,924 K
+
+Image Name:   svchost.exe
+PID:          9516
+Session Name: Services
+Session#:     0
+Mem Usage:    7,444 K
+
+Image Name:   svchost.exe
+PID:          9468
+Session Name: Console
+Session#:     1
+Mem Usage:    31,388 K
+
+Image Name:   SearchIndexer.exe
+PID:          8468
+Session Name: Services
+Session#:     0
+Mem Usage:    47,564 K
+
+Image Name:   Dell.Update.SubAgent.exe
+PID:          5724
+Session Name: Services
+Session#:     0
+Mem Usage:    58,644 K
+
+Image Name:   conhost.exe
+PID:          5476
+Session Name: Services
+Session#:     0
+Mem Usage:    6,956 K
+
+Image Name:   Dell.TechHub.Analytics.SubAgent.exe
+PID:          5792
+Session Name: Services
+Session#:     0
+Mem Usage:    169,788 K
+
+Image Name:   conhost.exe
+PID:          5484
+Session Name: Services
+Session#:     0
+Mem Usage:    6,964 K
+
+Image Name:   Dell.CoreServices.Client.exe
+PID:          5796
+Session Name: Services
+Session#:     0
+Mem Usage:    191,860 K
+
+Image Name:   Dell.TechHub.Instrumentation.SubAgent.exe
+PID:          10060
+Session Name: Services
+Session#:     0
+Mem Usage:    213,260 K
+
+Image Name:   Dell.TechHub.Diagnostics.SubAgent.exe
+PID:          9988
+Session Name: Services
+Session#:     0
+Mem Usage:    170,664 K
+
+Image Name:   conhost.exe
+PID:          10044
+Session Name: Services
+Session#:     0
+Mem Usage:    7,040 K
+
+Image Name:   conhost.exe
+PID:          7136
+Session Name: Services
+Session#:     0
+Mem Usage:    7,280 K
+
+Image Name:   Dell.TechHub.DataManager.SubAgent.exe
+PID:          10288
+Session Name: Services
+Session#:     0
+Mem Usage:    140,216 K
+
+Image Name:   conhost.exe
+PID:          10304
+Session Name: Services
+Session#:     0
+Mem Usage:    6,956 K
+
+Image Name:   splwow64.exe
+PID:          11140
+Session Name: Console
+Session#:     1
+Mem Usage:    9,800 K
+
+Image Name:   StartMenuExperienceHost.exe
+PID:          10308
+Session Name: Console
+Session#:     1
+Mem Usage:    71,672 K
+
+Image Name:   RuntimeBroker.exe
+PID:          11532
+Session Name: Console
+Session#:     1
+Mem Usage:    23,596 K
+
+Image Name:   svchost.exe
+PID:          11880
+Session Name: Services
+Session#:     0
+Mem Usage:    9,800 K
+
+Image Name:   SearchApp.exe
+PID:          12148
+Session Name: Console
+Session#:     1
+Mem Usage:    273,908 K
+
+Image Name:   svchost.exe
+PID:          12184
+Session Name: Services
+Session#:     0
+Mem Usage:    5,588 K
+
+Image Name:   svchost.exe
+PID:          9552
+Session Name: Services
+Session#:     0
+Mem Usage:    7,252 K
+
+Image Name:   RuntimeBroker.exe
+PID:          11432
+Session Name: Console
+Session#:     1
+Mem Usage:    40,224 K
+
+Image Name:   WmiPrvSE.exe
+PID:          12884
+Session Name: Services
+Session#:     0
+Mem Usage:    14,856 K
+
+Image Name:   SkypeBackgroundHost.exe
+PID:          13556
+Session Name: Console
+Session#:     1
+Mem Usage:    920 K
+
+Image Name:   SkypeApp.exe
+PID:          13564
+Session Name: Console
+Session#:     1
+Mem Usage:    38,556 K
+
+Image Name:   LockApp.exe
+PID:          14008
+Session Name: Console
+Session#:     1
+Mem Usage:    54,624 K
+
+Image Name:   Dell.TechHub.Instrumentation.UserProcess.exe
+PID:          14144
+Session Name: Console
+Session#:     1
+Mem Usage:    112,432 K
+
+Image Name:   RuntimeBroker.exe
+PID:          14224
+Session Name: Console
+Session#:     1
+Mem Usage:    29,568 K
+
+Image Name:   brightdata.exe
+PID:          14300
+Session Name: Console
+Session#:     1
+Mem Usage:    24,968 K
+
+Image Name:   conhost.exe
+PID:          14320
+Session Name: Console
+Session#:     1
+Mem Usage:    6,272 K
+
+Image Name:   TextInputHost.exe
+PID:          14844
+Session Name: Console
+Session#:     1
+Mem Usage:    50,968 K
+
+Image Name:   RuntimeBroker.exe
+PID:          12144
+Session Name: Console
+Session#:     1
+Mem Usage:    26,360 K
+
+Image Name:   RuntimeBroker.exe
+PID:          15984
+Session Name: Console
+Session#:     1
+Mem Usage:    14,016 K
+
+Image Name:   SecurityHealthSystray.exe
+PID:          16068
+Session Name: Console
+Session#:     1
+Mem Usage:    12,172 K
+
+Image Name:   SecurityHealthService.exe
+PID:          16100
+Session Name: Services
+Session#:     0
+Mem Usage:    19,264 K
+
+Image Name:   RtkNGUI64.exe
+PID:          16352
+Session Name: Console
+Session#:     1
+Mem Usage:    12,416 K
+
+Image Name:   RAVBg64.exe
+PID:          15072
+Session Name: Console
+Session#:     1
+Mem Usage:    11,788 K
+
+Image Name:   EPPCCMON.EXE
+PID:          7904
+Session Name: Console
+Session#:     1
+Mem Usage:    7,956 K
+
+Image Name:   CNAP3LAK.EXE
+PID:          5636
+Session Name: Console
+Session#:     1
+Mem Usage:    7,172 K
+
+Image Name:   CNABHSWD.EXE
+PID:          12012
+Session Name: Console
+Session#:     1
+Mem Usage:    11,116 K
+
+Image Name:   E_YATIUPE.EXE
+PID:          11600
+Session Name: Console
+Session#:     1
+Mem Usage:    9,484 K
+
+Image Name:   OpenVPNConnect.exe
+PID:          12852
+Session Name: Console
+Session#:     1
+Mem Usage:    77,892 K
+
+Image Name:   E_YATIYUE.EXE
+PID:          2808
+Session Name: Console
+Session#:     1
+Mem Usage:    9,696 K
+
+Image Name:   OpenVPNConnect.exe
+PID:          16408
+Session Name: Console
+Session#:     1
+Mem Usage:    67,264 K
+
+Image Name:   OpenVPNConnect.exe
+PID:          16416
+Session Name: Console
+Session#:     1
+Mem Usage:    42,864 K
+
+Image Name:   OpenVPNConnect.exe
+PID:          16592
+Session Name: Console
+Session#:     1
+Mem Usage:    65,604 K
+
+Image Name:   chrome.exe
+PID:          16692
+Session Name: Console
+Session#:     1
+Mem Usage:    158,752 K
+
+Image Name:   chrome.exe
+PID:          16720
+Session Name: Console
+Session#:     1
+Mem Usage:    6,000 K
+
+Image Name:   chrome.exe
+PID:          16948
+Session Name: Console
+Session#:     1
+Mem Usage:    64,896 K
+
+Image Name:   chrome.exe
+PID:          16960
+Session Name: Console
+Session#:     1
+Mem Usage:    37,940 K
+
+Image Name:   chrome.exe
+PID:          17028
+Session Name: Console
+Session#:     1
+Mem Usage:    16,132 K
+
+Image Name:   EEventManager.exe
+PID:          4440
+Session Name: Console
+Session#:     1
+Mem Usage:    14,624 K
+
+Image Name:   svchost.exe
+PID:          11472
+Session Name: Services
+Session#:     0
+Mem Usage:    4,568 K
+
+Image Name:   svchost.exe
+PID:          18124
+Session Name: Services
+Session#:     0
+Mem Usage:    6,404 K
+
+Image Name:   ShellExperienceHost.exe
+PID:          2672
+Session Name: Console
+Session#:     1
+Mem Usage:    63,340 K
+
+Image Name:   RuntimeBroker.exe
+PID:          2516
+Session Name: Console
+Session#:     1
+Mem Usage:    18,868 K
+
+Image Name:   svchost.exe
+PID:          17928
+Session Name: Services
+Session#:     0
+Mem Usage:    9,148 K
+
+Image Name:   ApplicationFrameHost.exe
+PID:          14784
+Session Name: Console
+Session#:     1
+Mem Usage:    39,396 K
+
+Image Name:   WinStore.App.exe
+PID:          5316
+Session Name: Console
+Session#:     1
+Mem Usage:    980 K
+
+Image Name:   svchost.exe
+PID:          17832
+Session Name: Console
+Session#:     1
+Mem Usage:    17,652 K
+
+Image Name:   RuntimeBroker.exe
+PID:          12212
+Session Name: Console
+Session#:     1
+Mem Usage:    12,980 K
+
+Image Name:   ServiceShell.exe
+PID:          4312
+Session Name: Services
+Session#:     0
+Mem Usage:    81,300 K
+
+Image Name:   jhi_service.exe
+PID:          6316
+Session Name: Services
+Session#:     0
+Mem Usage:    5,392 K
+
+Image Name:   LMS.exe
+PID:          6420
+Session Name: Services
+Session#:     0
+Mem Usage:    8,012 K
+
+Image Name:   svchost.exe
+PID:          14872
+Session Name: Services
+Session#:     0
+Mem Usage:    19,412 K
+
+Image Name:   SgrmBroker.exe
+PID:          1608
+Session Name: Services
+Session#:     0
+Mem Usage:    7,652 K
+
+Image Name:   SupportAssistAgent.exe
+PID:          17564
+Session Name: Services
+Session#:     0
+Mem Usage:    351,536 K
+
+Image Name:   svchost.exe
+PID:          16136
+Session Name: Services
+Session#:     0
+Mem Usage:    9,252 K
+
+Image Name:   Calculator.exe
+PID:          9768
+Session Name: Console
+Session#:     1
+Mem Usage:    1,052 K
+
+Image Name:   chrome.exe
+PID:          12540
+Session Name: Console
+Session#:     1
+Mem Usage:    60,324 K
+
+Image Name:   svchost.exe
+PID:          2308
+Session Name: Services
+Session#:     0
+Mem Usage:    4,612 K
+
+Image Name:   svchost.exe
+PID:          4908
+Session Name: Services
+Session#:     0
+Mem Usage:    8,444 K
+
+Image Name:   taskhostw.exe
+PID:          17636
+Session Name: Console
+Session#:     1
+Mem Usage:    15,348 K
+
+Image Name:   SearchApp.exe
+PID:          14548
+Session Name: Console
+Session#:     1
+Mem Usage:    67,252 K
+
+Image Name:   svchost.exe
+PID:          6616
+Session Name: Services
+Session#:     0
+Mem Usage:    11,184 K
+
+Image Name:   chrome.exe
+PID:          9852
+Session Name: Console
+Session#:     1
+Mem Usage:    20,792 K
+
+Image Name:   dllhost.exe
+PID:          12712
+Session Name: Console
+Session#:     1
+Mem Usage:    12,980 K
+
+Image Name:   chrome.exe
+PID:          17836
+Session Name: Console
+Session#:     1
+Mem Usage:    44,980 K
+
+Image Name:   chrome.exe
+PID:          15936
+Session Name: Console
+Session#:     1
+Mem Usage:    23,076 K
+
+Image Name:   firefox.exe
+PID:          18320
+Session Name: Console
+Session#:     1
+Mem Usage:    511,828 K
+
+Image Name:   crashhelper.exe
+PID:          14532
+Session Name: Console
+Session#:     1
+Mem Usage:    6,360 K
+
+Image Name:   firefox.exe
+PID:          1784
+Session Name: Console
+Session#:     1
+Mem Usage:    401,772 K
+
+Image Name:   firefox.exe
+PID:          15992
+Session Name: Console
+Session#:     1
+Mem Usage:    13,564 K
+
+Image Name:   CompPkgSrv.exe
+PID:          2260
+Session Name: Console
+Session#:     1
+Mem Usage:    7,948 K
+
+Image Name:   firefox.exe
+PID:          8036
+Session Name: Console
+Session#:     1
+Mem Usage:    105,120 K
+
+Image Name:   firefox.exe
+PID:          4000
+Session Name: Console
+Session#:     1
+Mem Usage:    27,036 K
+
+Image Name:   firefox.exe
+PID:          1808
+Session Name: Console
+Session#:     1
+Mem Usage:    134,624 K
+
+Image Name:   firefox.exe
+PID:          1984
+Session Name: Console
+Session#:     1
+Mem Usage:    14,916 K
+
+Image Name:   firefox.exe
+PID:          10228
+Session Name: Console
+Session#:     1
+Mem Usage:    232,352 K
+
+Image Name:   firefox.exe
+PID:          14992
+Session Name: Console
+Session#:     1
+Mem Usage:    51,344 K
+
+Image Name:   firefox.exe
+PID:          14460
+Session Name: Console
+Session#:     1
+Mem Usage:    14,504 K
+
+Image Name:   firefox.exe
+PID:          2256
+Session Name: Console
+Session#:     1
+Mem Usage:    18,264 K
+
+Image Name:   rundll32.exe
+PID:          13088
+Session Name: Console
+Session#:     1
+Mem Usage:    8,996 K
+
+Image Name:   svchost.exe
+PID:          7004
+Session Name: Services
+Session#:     0
+Mem Usage:    5,648 K
+
+Image Name:   Video.UI.exe
+PID:          3820
+Session Name: Console
+Session#:     1
+Mem Usage:    1,368 K
+
+Image Name:   RuntimeBroker.exe
+PID:          8276
+Session Name: Console
+Session#:     1
+Mem Usage:    8,748 K
+
+Image Name:   svchost.exe
+PID:          8448
+Session Name: Services
+Session#:     0
+Mem Usage:    20,144 K
+
+Image Name:   MpCopyAccelerator.exe
+PID:          15420
+Session Name: Services
+Session#:     0
+Mem Usage:    5,892 K
+
+Image Name:   SystemSettings.exe
+PID:          3748
+Session Name: Console
+Session#:     1
+Mem Usage:    1,696 K
+
+Image Name:   chrome.exe
+PID:          17668
+Session Name: Console
+Session#:     1
+Mem Usage:    66,888 K
+
+Image Name:   firefox.exe
+PID:          15672
+Session Name: Console
+Session#:     1
+Mem Usage:    38,868 K
+
+Image Name:   chrome.exe
+PID:          1988
+Session Name: Console
+Session#:     1
+Mem Usage:    74,948 K
+
+Image Name:   firefox.exe
+PID:          14432
+Session Name: Console
+Session#:     1
+Mem Usage:    305,092 K
+
+Image Name:   firefox.exe
+PID:          13768
+Session Name: Console
+Session#:     1
+Mem Usage:    204,108 K
+
+Image Name:   xampp-control.exe
+PID:          1284
+Session Name: Console
+Session#:     1
+Mem Usage:    21,952 K
+
+Image Name:   mysqld.exe
+PID:          11784
+Session Name: Console
+Session#:     1
+Mem Usage:    40,196 K
+
+Image Name:   SearchApp.exe
+PID:          15848
+Session Name: Console
+Session#:     1
+Mem Usage:    214,364 K
+
+Image Name:   svchost.exe
+PID:          17600
+Session Name: Services
+Session#:     0
+Mem Usage:    12,212 K
+
+Image Name:   svchost.exe
+PID:          6032
+Session Name: Services
+Session#:     0
+Mem Usage:    14,748 K
+
+Image Name:   firefox.exe
+PID:          5188
+Session Name: Console
+Session#:     1
+Mem Usage:    30,228 K
+
+Image Name:   firefox.exe
+PID:          15340
+Session Name: Console
+Session#:     1
+Mem Usage:    30,184 K
+
+Image Name:   firefox.exe
+PID:          9288
+Session Name: Console
+Session#:     1
+Mem Usage:    30,268 K
+
+Image Name:   WindowsTerminal.exe
+PID:          6480
+Session Name: Console
+Session#:     1
+Mem Usage:    85,000 K
+
+Image Name:   OpenConsole.exe
+PID:          1052
+Session Name: Console
+Session#:     1
+Mem Usage:    8,704 K
+
+Image Name:   powershell.exe
+PID:          1372
+Session Name: Console
+Session#:     1
+Mem Usage:    76,188 K
+
+Image Name:   svchost.exe
+PID:          3360
+Session Name: Services
+Session#:     0
+Mem Usage:    7,460 K
+
+Image Name:   cmd.exe
+PID:          13964
+Session Name: Console
+Session#:     1
+Mem Usage:    4,872 K
+
+Image Name:   conhost.exe
+PID:          2456
+Session Name: Console
+Session#:     1
+Mem Usage:    13,456 K
+
+Image Name:   tasklist.exe
+PID:          15032
+Session Name: Console
+Session#:     1
+Mem Usage:    9,192 K
